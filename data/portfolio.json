@@ -332,27 +332,6 @@
       "issuer": "Calibo AI Academy",
       "year": "Oct 2026",
       "credentialUrl": "./assets/cert-manthan.pdf"
-    },
-    {
-      "title": "Computer Vision and Image Processing – Fundamentals and Applications",
-      "issuer": "NPTEL (Hall Ticket)",
-      "year": "Apr 2026",
-      "courseCode": "SEM1NOC26: EE31",
-      "credentialUrl": "./assets/nptel-computer-vision-hallticket.pdf"
-    },
-    {
-      "title": "Human Computer Interaction (HCI)",
-      "issuer": "NPTEL (Hall Ticket)",
-      "year": "Apr 2026",
-      "courseCode": "SEM1NOC26: CS70",
-      "credentialUrl": "./assets/nptel-hci-hallticket.pdf"
-    },
-    {
-      "title": "Blockchain and its Applications",
-      "issuer": "NPTEL (Hall Ticket)",
-      "year": "Apr 2026",
-      "courseCode": "SEM1NOC26: CS34",
-      "credentialUrl": "./assets/nptel-blockchain-hallticket.pdf"
     }
   ],
   "achievements": [],
