@@ -332,6 +332,12 @@
       "issuer": "Calibo AI Academy",
       "year": "Oct 2026",
       "credentialUrl": "./assets/cert-manthan.pdf"
+    },
+    {
+      "title": "Certificate for the Completion of Joomla Training",
+      "issuer": "Spoken Tutorial, IIT Bombay",
+      "year": "Sep 2026",
+      "credentialUrl": "./assets/cert-joomla.pdf"
     }
   ],
   "achievements": [],
