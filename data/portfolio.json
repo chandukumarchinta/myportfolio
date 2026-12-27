@@ -335,27 +335,24 @@
     },
     {
       "title": "Computer Vision and Image Processing – Fundamentals and Applications",
-      "issuer": "NPTEL",
+      "issuer": "NPTEL (Hall Ticket)",
       "year": "Apr 2026",
       "courseCode": "SEM1NOC26: EE31",
-      "credentialUrl": "",
-      "detailsNote": "Official NPTEL e-Certificate PDF will be linked once uploaded."
+      "credentialUrl": "./assets/nptel-computer-vision-hallticket.pdf"
     },
     {
       "title": "Human Computer Interaction (HCI)",
-      "issuer": "NPTEL",
+      "issuer": "NPTEL (Hall Ticket)",
       "year": "Apr 2026",
       "courseCode": "SEM1NOC26: CS70",
-      "credentialUrl": "",
-      "detailsNote": "Official NPTEL e-Certificate PDF will be linked once uploaded."
+      "credentialUrl": "./assets/nptel-hci-hallticket.pdf"
     },
     {
       "title": "Blockchain and its Applications",
-      "issuer": "NPTEL",
+      "issuer": "NPTEL (Hall Ticket)",
       "year": "Apr 2026",
       "courseCode": "SEM1NOC26: CS34",
-      "credentialUrl": "",
-      "detailsNote": "Official NPTEL e-Certificate PDF will be linked once uploaded."
+      "credentialUrl": "./assets/nptel-blockchain-hallticket.pdf"
     }
   ],
   "achievements": [],
