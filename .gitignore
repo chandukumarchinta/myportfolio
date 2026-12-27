@@ -1,0 +1,4 @@
+# Exclude private exam Hall Tickets from public GitHub repo
+assets/cert-computer-vision.pdf
+assets/cert-hci.pdf
+assets/cert-blockchain.pdf

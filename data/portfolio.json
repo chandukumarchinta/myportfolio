@@ -1,0 +1,363 @@
+{
+  "meta": {
+    "title": "CHINTA HEMA CHANDU KUMAR — Portfolio",
+    "description": "Personal portfolio of CHINTA HEMA CHANDU KUMAR — Final-year Computer Science student focused on Python, SQL, MySQL data pipelines, and applied AI.",
+    "lastUpdated": "December 2026"
+  },
+  "identity": {
+    "fullName": "CHINTA HEMA CHANDU KUMAR",
+    "initials": "CK",
+    "targetRole": "Computer Science Student · Data & AI",
+    "rotatingRoles": [
+      "Computer Science Student · Data & AI",
+      "Python · SQL · MySQL Pipelines",
+      "Generative AI & Computer Vision"
+    ],
+    "valueProposition": "Final-year Computer Science student working with Python, SQL, MySQL, and AI tools to clean messy datasets, build structured pipelines, and solve real-world problems.",
+    "openToOpportunities": true,
+    "availabilityText": "Open to Opportunities · Class of 2027",
+    "location": "Vijayawada, Andhra Pradesh, India",
+    "locationShort": "Vijayawada, IN",
+    "photo": "./assets/photo.jpg",
+    "photoAlt": "Portrait of CHINTA HEMA CHANDU KUMAR",
+    "resumePdf": "./assets/resume.pdf",
+    "highlights": [
+      "Python · SQL · MySQL",
+      "ELT & Data Validation",
+      "RAG & YOLO Projects",
+      "Documented on GitHub"
+    ]
+  },
+  "contact": {
+    "email": "chandukumarchinta@gmail.com",
+    "phone": "+91 8341179420",
+    "github": "https://github.com/chandukumarchinta",
+    "githubUsername": "chandukumarchinta",
+    "linkedin": "https://linkedin.com/in/chinta-hema-chandu-kumar-8b0410398",
+    "formspreeEndpoint": "",
+    "formSubmitEndpoint": "https://formsubmit.co/ajax/chandukumarchinta@gmail.com",
+    "otherLinks": []
+  },
+  "about": {
+    "summary": "Final-year Computer Science student (graduating 2027) who enjoys working through messy data to find what it says. Experienced in cleaning and analyzing food order and Titanic datasets using Python, SQL and MySQL.",
+    "cards": [
+      {
+        "title": "Education",
+        "body": "B.Tech in Computer Science & Engineering · Dhanekula Institute of Engineering and Technology (Autonomous) · 2023–2027 · CGPA: 6.3."
+      },
+      {
+        "title": "Core Specialization",
+        "body": "Data cleaning, exploratory data analysis (EDA), relational SQL modeling in MySQL, and applied AI."
+      },
+      {
+        "title": "Internship Training",
+        "body": "Completed an 8-week Generative AI internship at AIMERS Society and a short-term Cloud Computing Engineering internship at ExcelR EdTech Pvt. Ltd. (Azure/AWS)."
+      },
+      {
+        "title": "Technical Interests",
+        "body": "ELT data pipelines, SQL data-quality validation, Power BI dashboards, RAG chatbots, and computer vision."
+      },
+      {
+        "title": "Practical Project Experience",
+        "body": "5 documented hands-on projects spanning Food Orders ELT, Titanic SQL views, YOLO object detection, PandaAI RAG, and AI Interviewer."
+      },
+      {
+        "title": "Career Aspiration",
+        "body": "Building real-world software, data, and AI solutions that turn complex information into practical outcomes."
+      },
+      {
+        "title": "Problem-Solving Approach",
+        "body": "Inspect raw data quality first, remove duplicates and handle missing values systematically, validate with SQL checks, then communicate clear takeaways."
+      }
+    ]
+  },
+  "skills": [
+    {
+      "code": "PR",
+      "category": "Programming & Data",
+      "description": "Core languages and libraries for data cleaning and exploration.",
+      "items": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "NumPy",
+        "Data Cleaning",
+        "Exploratory Data Analysis (EDA)",
+        "Data Validation"
+      ]
+    },
+    {
+      "code": "VZ",
+      "category": "Data Visualization",
+      "description": "Communicating patterns clearly across dashboards and charts.",
+      "items": [
+        "Power BI",
+        "Excel",
+        "Matplotlib",
+        "Seaborn"
+      ]
+    },
+    {
+      "code": "DB",
+      "category": "Databases & Pipelines",
+      "description": "Relational and document stores plus preprocessing workflows.",
+      "items": [
+        "MySQL",
+        "MongoDB",
+        "ETL/ELT Pipelines",
+        "Data Transformation",
+        "Handling Missing Values"
+      ]
+    },
+    {
+      "code": "ML",
+      "category": "Machine Learning & Vision",
+      "description": "Applied modeling and real-time computer vision workflows.",
+      "items": [
+        "Machine Learning",
+        "Computer Vision",
+        "YOLO",
+        "OpenCV",
+        "Hugging Face"
+      ]
+    },
+    {
+      "code": "AI",
+      "category": "Generative AI & RAG",
+      "description": "LLM integration, grounded retrieval, and prompt design.",
+      "items": [
+        "Generative AI",
+        "LLMs",
+        "RAG",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "code": "AP",
+      "category": "App Development & Tools",
+      "description": "Web APIs, version control, notebooks, and editors.",
+      "items": [
+        "Flask",
+        "REST APIs",
+        "API Integration",
+        "Git",
+        "GitHub",
+        "Jupyter Notebook",
+        "VS Code"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "food-orders-elt",
+      "title": "Food Orders ELT Pipeline",
+      "domain": "Data & SQL",
+      "problem": "Raw food order datasets contain duplicate entries and missing values that distort downstream order summaries.",
+      "solution": "Built a Python and Pandas preprocessing pipeline to clean and deduplicate records, loaded them into MySQL, and analyzed order trends with SQL.",
+      "features": [
+        "Removed duplicate food order records using Python and Pandas.",
+        "Handled missing values prior to relational loading.",
+        "Loaded clean data into MySQL and ran analytical SQL queries."
+      ],
+      "stack": [
+        "Python",
+        "Pandas",
+        "MySQL",
+        "SQL"
+      ],
+      "evaluation": "Qualitative testing via SQL inspection and duplicate/null verification.",
+      "contribution": "Individual project — data cleaning, MySQL schema loading, and SQL analysis.",
+      "limitations": "Batch static dataset workflow; not connected to a live streaming order API.",
+      "screenshot": "",
+      "liveDemoUrl": "",
+      "githubUrl": "https://github.com/chandukumarchinta/food-oders-ELT-pipeline",
+      "codeSnippetLabel": "Illustrative SQL Pattern",
+      "codeSnippet": "SELECT order_category, COUNT(*) AS total_orders\nFROM food_orders_clean\nWHERE order_status IS NOT NULL\nGROUP BY order_category\nORDER BY total_orders DESC;"
+    },
+    {
+      "id": "titanic-analysis",
+      "title": "Titanic Data Analysis Pipeline",
+      "domain": "Data & SQL",
+      "problem": "Historical passenger datasets include missing and inconsistent entries that need validation before cohort analysis.",
+      "solution": "Cleaned passenger data in Python, loaded it into MySQL, built reusable SQL views to study survival patterns, and added data-quality checks.",
+      "features": [
+        "Cleaned passenger records and loaded them into MySQL.",
+        "Built reusable SQL views to study survival patterns.",
+        "Added data-quality checks for invalid or missing values."
+      ],
+      "stack": [
+        "Python",
+        "MySQL",
+        "SQL"
+      ],
+      "evaluation": "Qualitative testing via SQL data-quality validation checks.",
+      "contribution": "Individual project — preprocessing script, MySQL tables, views, and checks.",
+      "limitations": "Uses a public benchmark dataset rather than live operational records.",
+      "screenshot": "",
+      "liveDemoUrl": "",
+      "githubUrl": "https://github.com/chandukumarchinta/ELT-pipeline",
+      "codeSnippetLabel": "Illustrative SQL View Pattern",
+      "codeSnippet": "CREATE OR REPLACE VIEW v_survival_summary AS\nSELECT pclass, sex, COUNT(*) AS passengers,\n       SUM(survived) AS survived_count\nFROM titanic_clean\nWHERE age IS NOT NULL\nGROUP BY pclass, sex;"
+    },
+    {
+      "id": "yolo-object-detection",
+      "title": "Object Detection using YOLO",
+      "domain": "Computer Vision",
+      "problem": "Manual inspection of visual scenes is slow when real-time object localization is needed across live frames.",
+      "solution": "Built a real-time object detection application using Python, YOLO, and OpenCV to detect and annotate objects frame by frame.",
+      "features": [
+        "Real-time frame capture and processing via OpenCV.",
+        "Per-frame object detection using YOLO inference.",
+        "Live annotated bounding-box output display."
+      ],
+      "stack": [
+        "Python",
+        "YOLO",
+        "OpenCV"
+      ],
+      "evaluation": "Qualitative testing only on live visual frames.",
+      "contribution": "Individual project — OpenCV capture loop and YOLO inference integration.",
+      "limitations": "Uses pre-trained weights without custom dataset fine-tuning.",
+      "screenshot": "",
+      "liveDemoUrl": "",
+      "githubUrl": "https://github.com/chandukumarchinta/object-detection",
+      "codeSnippetLabel": "Illustrative OpenCV + YOLO Pattern",
+      "codeSnippet": "import cv2\nfrom ultralytics import YOLO\n\nmodel = YOLO(\"yolov8n.pt\")\ncap = cv2.VideoCapture(0)\nwhile cap.isOpened():\n    ret, frame = cap.read()\n    if not ret: break\n    for r in model(frame, stream=True):\n        cv2.imshow(\"YOLO\", r.plot())"
+    },
+    {
+      "id": "panda-ai-chatbot",
+      "title": "PandaAI Chatbot",
+      "domain": "RAG",
+      "problem": "General-purpose LLMs can drift from specific source material when answering targeted questions.",
+      "solution": "Built a chatbot in Python that uses retrieval-augmented generation (RAG) with LLM APIs to ground responses in retrieved context.",
+      "features": [
+        "Question-answering flow powered by RAG.",
+        "LLM API integration with context-augmented prompts.",
+        "Answers grounded directly in retrieved content."
+      ],
+      "stack": [
+        "Python",
+        "LLM APIs",
+        "RAG"
+      ],
+      "evaluation": "Qualitative testing only using sample question-answer queries.",
+      "contribution": "Individual project — retrieval pipeline, prompt design, and LLM API integration.",
+      "limitations": "Response quality depends on retrieval relevance and external API availability.",
+      "screenshot": "",
+      "liveDemoUrl": "",
+      "githubUrl": "https://github.com/chandukumarchinta/panda-ai",
+      "codeSnippetLabel": "Illustrative RAG Pattern",
+      "codeSnippet": "def answer_question(query, retriever, llm):\n    docs = retriever.fetch(query)\n    context = \"\\n\".join(d.page_content for d in docs)\n    return llm.generate(f\"Context:\\n{context}\\n\\nQuestion: {query}\")"
+    },
+    {
+      "id": "ai-interviewer-chatbot",
+      "title": "AI Interviewer Chatbot",
+      "domain": "GenAI",
+      "problem": "Students often lack an accessible, repeatable way to practice technical and behavioral interviews.",
+      "solution": "Built a Python conversational application using LLM APIs for practicing multi-turn interview Q&A sessions.",
+      "features": [
+        "Interactive interview-practice experience with an AI interviewer.",
+        "Multi-turn question flow driven by LLM APIs and prompt engineering.",
+        "Supports repeatable self-paced preparation."
+      ],
+      "stack": [
+        "Python",
+        "LLM APIs"
+      ],
+      "evaluation": "Qualitative testing only across sample multi-turn interview sessions.",
+      "contribution": "Individual project — conversation flow, prompt setup, and API integration.",
+      "limitations": "AI-generated feedback is best complemented with human mock interviews.",
+      "screenshot": "",
+      "liveDemoUrl": "",
+      "githubUrl": "https://github.com/chandukumarchinta/PERSONA-AI",
+      "codeSnippetLabel": "Illustrative Multi-Turn Prompt",
+      "codeSnippet": "system_prompt = (\n    \"You are a concise technical interviewer. \"\n    \"Ask one clear question at a time and wait for the answer.\"\n)"
+    }
+  ],
+  "training": [
+    {
+      "step": "01",
+      "period": "May 2025 – July 2025",
+      "title": "Generative AI Intern (Training)",
+      "organization": "AIMERS Society",
+      "type": "8-Week Internship Training",
+      "certificateUrl": "./assets/cert-aimers.pdf",
+      "details": [
+        "Completed an 8-week internship in Generative AI.",
+        "Worked with AI models, Hugging Face, image classification, and object detection."
+      ]
+    },
+    {
+      "step": "02",
+      "period": "May 2026 – July 2026",
+      "title": "Cloud Computing Engineering Intern (Training)",
+      "organization": "ExcelR EdTech Pvt. Ltd.",
+      "type": "Short-Term Internship Training",
+      "certificateUrl": "./assets/cert-excelr.pdf",
+      "details": [
+        "Completed a short-term internship in Cloud Computing Engineering (Azure/AWS).",
+        "Gained foundational knowledge of cloud services and cloud computing concepts."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "Dhanekula Institute of Engineering and Technology (Autonomous)",
+      "period": "2023 – 2027",
+      "score": "CGPA: 6.3"
+    },
+    {
+      "degree": "Intermediate Education",
+      "institution": "Narayana Junior College",
+      "period": "2021 – 2023",
+      "score": "Completed"
+    },
+    {
+      "degree": "Secondary School Education",
+      "institution": "Naga Lakshmi High School",
+      "period": "2020 – 2021",
+      "score": "Completed"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Google Cloud Career Launchpad: Computing Foundations (GCCF)",
+      "issuer": "Google Cloud",
+      "year": "Sep 2025",
+      "credentialUrl": "./assets/cert-gccf.pdf"
+    },
+    {
+      "title": "Manthan Mini AI Hackathon — Certificate of Participation",
+      "issuer": "Calibo AI Academy",
+      "year": "Oct 2026",
+      "credentialUrl": "./assets/cert-manthan.pdf"
+    },
+    {
+      "title": "Computer Vision and Image Processing – Fundamentals and Applications",
+      "issuer": "NPTEL",
+      "year": "Apr 2026",
+      "courseCode": "SEM1NOC26: EE31",
+      "credentialUrl": "",
+      "detailsNote": "Official NPTEL e-Certificate PDF will be linked once uploaded."
+    },
+    {
+      "title": "Human Computer Interaction (HCI)",
+      "issuer": "NPTEL",
+      "year": "Apr 2026",
+      "courseCode": "SEM1NOC26: CS70",
+      "credentialUrl": "",
+      "detailsNote": "Official NPTEL e-Certificate PDF will be linked once uploaded."
+    },
+    {
+      "title": "Blockchain and its Applications",
+      "issuer": "NPTEL",
+      "year": "Apr 2026",
+      "courseCode": "SEM1NOC26: CS34",
+      "credentialUrl": "",
+      "detailsNote": "Official NPTEL e-Certificate PDF will be linked once uploaded."
+    }
+  ],
+  "achievements": [],
+  "blog": []
+}
