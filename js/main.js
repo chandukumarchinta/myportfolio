@@ -108,6 +108,9 @@
       { id: 'skills', label: 'Skills' },
       { id: 'projects', label: 'Projects' },
       { id: 'training', label: 'Training' },
+      ...(data.certifications && data.certifications.length
+        ? [{ id: 'certifications', label: 'Certifications' }]
+        : []),
       { id: 'contact', label: 'Contact' },
     ];
 
