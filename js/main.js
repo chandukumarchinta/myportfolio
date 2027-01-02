@@ -1410,7 +1410,7 @@
 
     document.addEventListener('pointerdown', (e) => {
       const target = e.target.closest(selector);
-      if (!target || target.disabled) return;
+      if (!target || target.disabled || target.classList.contains('dl-btn')) return;
 
       // Crisp elastic pop
       target.classList.remove('btn-curtain-pop');
