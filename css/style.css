@@ -2047,13 +2047,14 @@ code, pre { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospa
   --tooltip-height: 35px;
   --tooltip-width: 112px;
   --gap-between-tooltip-to-button: 18px;
-  --button-color: #1163ff;
+  --button-color: var(--gradient-btn);
   --tooltip-color: #fff;
   width: var(--width);
   height: var(--height);
   padding: 0;
   border: 0;
   background: var(--button-color);
+  box-shadow: 0 8px 24px -10px rgba(37, 99, 235, 0.7);
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -2066,7 +2067,7 @@ code, pre { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospa
   cursor: pointer;
   flex-shrink: 0;
   overflow: visible;
-  transition: background 0.3s;
+  transition: background 0.3s, box-shadow 0.2s ease, transform 0.18s ease;
 }
 
 .dl-btn--sm {
@@ -2174,6 +2175,7 @@ code, pre { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospa
 .dl-btn:hover,
 .dl-btn:focus-visible {
   background: #6c18ff;
+  box-shadow: 0 12px 28px -8px rgba(34, 211, 238, 0.5);
 }
 
 .dl-btn:hover .dl-btn-text,
