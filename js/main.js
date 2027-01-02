@@ -64,6 +64,23 @@
   }
 
   /* ---------- Résumé Download Helper ---------- */
+  /*
+   * From Uiverse.io by satyamchaudharydev - https://uiverse.io/satyamchaudharydev/afraid-yak-30
+   * MIT License, Copyright (c) satyamchaudharydev (satyam)
+   */
+  const RESUME_DOWNLOAD_SVG = '<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="2em" height="2em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15V3m0 12l-4-4m4 4l4-4M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17"></path></svg>';
+
+  function buildResumeButton({ extraClass = '', attrs = '', label = 'Download Résumé', tooltip = 'Size: 299 KB' } = {}) {
+    return `
+      <button type="button" class="dl-btn${extraClass ? ' ' + extraClass : ''}" data-tooltip="${esc(tooltip)}" aria-label="${esc(label)}"${attrs ? ' ' + attrs : ''}>
+        <span class="dl-btn-wrapper">
+          <span class="dl-btn-text">${esc(label)}</span>
+          <span class="dl-btn-icon">${RESUME_DOWNLOAD_SVG}</span>
+        </span>
+      </button>
+    `;
+  }
+
   function triggerResumeDownload() {
     const pdf = PORTFOLIO?.identity?.resumePdf;
     if (pdf) {
@@ -107,10 +124,7 @@
 
         <div class="nav-actions">
           <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme">${getTheme() === 'dark' ? '☀' : '☾'}</button>
-          <button type="button" class="btn btn-primary btn-sm nav-resume-btn" data-resume-btn="true">
-            ${ICONS.download}
-            <span>Download Résumé</span>
-          </button>
+          ${buildResumeButton({ extraClass: 'dl-btn--sm nav-resume-btn dl-btn--tooltip-below', attrs: 'data-resume-btn="true"' })}
           <button type="button" id="hamburger-btn" class="icon-btn hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
             &#9776;
           </button>
@@ -119,10 +133,7 @@
 
       <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
         ${navItems.map((n) => `<a href="#${n.id}" data-nav="${n.id}">${esc(n.label)}</a>`).join('')}
-        <button type="button" class="btn btn-primary" data-resume-btn="true">
-          ${ICONS.download}
-          <span>Download Résumé</span>
-        </button>
+        ${buildResumeButton({ extraClass: 'dl-btn--mobile', attrs: 'data-resume-btn="true"' })}
       </nav>
       <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
     `;
@@ -224,10 +235,7 @@
 
               <div class="hero-actions">
                 <a href="#projects" class="btn btn-primary">View Projects &darr;</a>
-                <button type="button" class="btn btn-outline" data-hero-resume="true">
-                  ${ICONS.download}
-                  <span>Download Résumé</span>
-                </button>
+                ${buildResumeButton({ attrs: 'data-hero-resume="true"' })}
               </div>
 
               <div class="hero-socials">
@@ -529,7 +537,7 @@
 
               <div style="margin-top:1.35rem;display:flex;flex-wrap:wrap;gap:0.6rem">
                 ${c.email ? `<button type="button" class="btn btn-outline btn-sm" id="copy-email-btn">Copy Email</button>` : ''}
-                <button type="button" class="btn btn-primary btn-sm" id="contact-resume-btn">${ICONS.download} <span>Download Résumé</span></button>
+                ${buildResumeButton({ extraClass: 'dl-btn--sm', attrs: 'id="contact-resume-btn"' })}
               </div>
             </div>
 

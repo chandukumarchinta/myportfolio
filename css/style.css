@@ -2036,9 +2036,202 @@ code, pre { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospa
   .tilt-card { transform: none !important; }
 }
 
+/* =========================================================
+   From Uiverse.io by satyamchaudharydev - https://uiverse.io/satyamchaudharydev/afraid-yak-30
+   MIT License, Copyright (c) satyamchaudharydev (satyam)
+   Scoped as .dl-btn for Résumé Download buttons
+   ========================================================= */
+.dl-btn {
+  --width: 172px;
+  --height: 42px;
+  --tooltip-height: 35px;
+  --tooltip-width: 112px;
+  --gap-between-tooltip-to-button: 18px;
+  --button-color: #1163ff;
+  --tooltip-color: #fff;
+  width: var(--width);
+  height: var(--height);
+  padding: 0;
+  border: 0;
+  background: var(--button-color);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-radius: 0.45em;
+  font-family: "Arial", sans-serif;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+  overflow: visible;
+  transition: background 0.3s;
+}
+
+.dl-btn--sm {
+  --width: 156px;
+  --height: 36px;
+  font-size: 0.79rem;
+}
+
+.dl-btn--mobile {
+  --width: 100%;
+  --height: 42px;
+  margin-top: 0.35rem;
+}
+
+.dl-btn.nav-resume-btn {
+  display: none;
+}
+
+@media (min-width: 980px) {
+  .dl-btn.nav-resume-btn {
+    display: inline-flex;
+  }
+}
+
+.dl-btn::before {
+  position: absolute;
+  content: attr(data-tooltip);
+  width: var(--tooltip-width);
+  height: var(--tooltip-height);
+  background-color: var(--tooltip-color);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #111;
+  border-radius: 0.25em;
+  line-height: var(--tooltip-height);
+  bottom: calc(var(--height) + var(--gap-between-tooltip-to-button) + 10px);
+  left: calc(50% - var(--tooltip-width) / 2);
+  pointer-events: none;
+  z-index: 30;
+}
+
+.dl-btn::after {
+  position: absolute;
+  content: '';
+  width: 0;
+  height: 0;
+  border: 10px solid transparent;
+  border-top-color: var(--tooltip-color);
+  left: calc(50% - 10px);
+  bottom: calc(100% + var(--gap-between-tooltip-to-button) - 10px);
+  pointer-events: none;
+  z-index: 30;
+}
+
+.dl-btn::after,
+.dl-btn::before {
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s;
+}
+
+[data-theme="light"] .dl-btn::before {
+  box-shadow: 0 8px 22px -6px rgba(15, 23, 42, 0.22);
+}
+
+.dl-btn-wrapper,
+.dl-btn-text,
+.dl-btn-icon {
+  overflow: hidden;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  border-radius: inherit;
+  color: #fff;
+}
+
+.dl-btn-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 0;
+  white-space: nowrap;
+}
+
+.dl-btn-text,
+.dl-btn-icon {
+  transition: top 0.5s;
+}
+
+.dl-btn-icon {
+  color: #fff;
+  top: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dl-btn-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.dl-btn:hover,
+.dl-btn:focus-visible {
+  background: #6c18ff;
+}
+
+.dl-btn:hover .dl-btn-text,
+.dl-btn:focus-visible .dl-btn-text {
+  top: -100%;
+}
+
+.dl-btn:hover .dl-btn-icon,
+.dl-btn:focus-visible .dl-btn-icon {
+  top: 0;
+}
+
+.dl-btn:hover::before,
+.dl-btn:hover::after,
+.dl-btn:focus-visible::before,
+.dl-btn:focus-visible::after {
+  opacity: 1;
+  visibility: visible;
+}
+
+.dl-btn:hover::after,
+.dl-btn:focus-visible::after {
+  bottom: calc(var(--height) + var(--gap-between-tooltip-to-button) - 20px);
+}
+
+.dl-btn:hover::before,
+.dl-btn:focus-visible::before {
+  bottom: calc(var(--height) + var(--gap-between-tooltip-to-button));
+}
+
+/* Navbar variant: open tooltip below so it is never clipped above the viewport */
+.dl-btn--tooltip-below::before {
+  bottom: auto;
+  top: calc(var(--height) + var(--gap-between-tooltip-to-button) + 10px);
+}
+
+.dl-btn--tooltip-below::after {
+  bottom: auto;
+  top: calc(100% + var(--gap-between-tooltip-to-button) - 10px);
+  border-top-color: transparent;
+  border-bottom-color: var(--tooltip-color);
+}
+
+.dl-btn--tooltip-below:hover::after,
+.dl-btn--tooltip-below:focus-visible::after {
+  bottom: auto;
+  top: calc(var(--height) + var(--gap-between-tooltip-to-button) - 20px);
+}
+
+.dl-btn--tooltip-below:hover::before,
+.dl-btn--tooltip-below:focus-visible::before {
+  bottom: auto;
+  top: calc(var(--height) + var(--gap-between-tooltip-to-button));
+}
+
 /* Clean Print / Save-as-PDF Résumé */
 @media print {
-  .site-header, .back-to-top, .toast, .hero-actions, .hero-socials, .projects-toolbar, .project-actions, .capstone-actions, .contact-form, .gh-repos-wrap {
+  .site-header, .back-to-top, .toast, .hero-actions, .hero-socials, .projects-toolbar, .project-actions, .capstone-actions, .contact-form, .gh-repos-wrap, .dl-btn {
     display: none !important;
   }
   body, .section, .section-alt, .tilt-card, .contact-shell, .site-footer {
