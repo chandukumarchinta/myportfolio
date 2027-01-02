@@ -2042,8 +2042,8 @@ code, pre { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospa
    Scoped as .dl-btn for Résumé Download buttons
    ========================================================= */
 .dl-btn {
-  --width: 172px;
-  --height: 42px;
+  --width: 176px;
+  --height: 46px;
   --tooltip-height: 35px;
   --tooltip-width: 112px;
   --gap-between-tooltip-to-button: 18px;
@@ -2059,7 +2059,7 @@ code, pre { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospa
   align-items: center;
   justify-content: center;
   text-align: center;
-  border-radius: 0.45em;
+  border-radius: 999px;
   font-family: "Arial", sans-serif;
   font-size: 0.86rem;
   font-weight: 600;
@@ -2070,14 +2070,14 @@ code, pre { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospa
 }
 
 .dl-btn--sm {
-  --width: 156px;
-  --height: 36px;
+  --width: 162px;
+  --height: 38px;
   font-size: 0.79rem;
 }
 
 .dl-btn--mobile {
   --width: 100%;
-  --height: 42px;
+  --height: 46px;
   margin-top: 0.35rem;
 }
 
